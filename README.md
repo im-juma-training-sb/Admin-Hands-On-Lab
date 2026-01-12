@@ -333,15 +333,6 @@ Complete all lab validation checklists:
 - [GitHub Support](https://support.github.com)
 - GitHub Premium Support (Enterprise): Contact your account team
 
----
-
-## Feedback and Questions
-
-For questions about this training, contact:
-- **GitHub Admin Team:** github-admins@yourcompany.com
-- **Security Team:** security@yourcompany.com
-- **Identity Team:** identity@yourcompany.com
-- **Internal Wiki:** https://wiki.yourcompany.com/github-emu-administration
 
 ---
 
